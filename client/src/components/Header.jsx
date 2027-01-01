@@ -29,7 +29,7 @@ export default function Header() {
             style={{ backgroundImage: `url(${logo || "/assets/images/logo/NRITYASSWARA_KALANGAN_logo.png"})` }}></span>
           <span className="brand-text">
             <span className="brand-title">Nrityasswara Kalangan</span>
-            <span className="brand-sub">Schl. of Daance</span>
+            {/*<span className="brand-sub">Schl. of Daance</span>*/}
           </span>
         </Link>
         <nav id="primary-nav" className={`site-nav${open ? ' open' : ''}`} aria-label="Primary">

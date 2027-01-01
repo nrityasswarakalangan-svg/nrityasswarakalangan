@@ -19,3 +19,7 @@ Admin (login cookie): everything under `/api/admin/` – login, logout, me, stat
 
 Settings are in `public_html/api/config.php`. Data is stored as JSON files in `api/storage/` (no database needed).
 Requires PHP 7.4+ (8.1+ recommended).
+
+C:\xampp\php\php.exe -S localhost:8000 -t public_html dev/router.php
+npm run build:php
+

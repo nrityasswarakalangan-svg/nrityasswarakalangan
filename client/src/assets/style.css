@@ -79,7 +79,7 @@ h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); }
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: var(--blue-900);
+  background: var(--blue);
   border-bottom: 1px solid red;
 }
 .nav-wrap {
@@ -259,7 +259,15 @@ h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); }
 .ornamental-card p { margin: .2rem 0; line-height: 1.6; }
 .ornamental-card a { color: var(--blue); font-weight: 600; text-decoration: none; }
 .ornamental-card a:hover { text-decoration: underline; }
+.guru-description h4{
+  margin-top: 0;
+  font-size: 1.4rem;
+  color: var(--blue);
+  border-bottom: 2px solid var(--gold);
+  padding-bottom: .4rem;
+}
 @media (max-width: 600px) { .ornamental-card { padding: 1.2rem; } }
+
 
 /* ---------- About ---------- */
 .shloka-banner { text-align: center; margin: 1rem 0 2rem; }
@@ -315,7 +323,6 @@ h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); }
 
 .guru-logo .profile-img {
   width: 100%;
-  max-width: 280px;       /* change this for a bigger or smaller image */
   height: auto;
   aspect-ratio: 1 / 1;    /* keeps it a perfect circle */
   margin: 0 auto;
@@ -471,7 +478,7 @@ h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); }
 
 /* ---------- Footer ---------- */
 .site-footer {
-  background: #2a0f0f;
+  background: var(--blue);
   color: var(--gold);
   padding: 3rem 1rem 1rem;
   margin-top: 3rem;
@@ -503,12 +510,12 @@ h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); }
 .socials a[aria-label="Facebook"] i { color: #1877F2; }
 .socials a:hover i { filter: brightness(1.2); }
 .copyright {
-  border-top: 1px solid rgba(255,255,255,.1);
+  border-top: 1px solid red;
   margin-top: 1rem;
   padding-top: 1rem;
   font-size: .9rem;
   text-align: center;
-  color: #f5d98b;
+  color: var(--gold);
 }
 @media (max-width: 768px) {
   .footer-grid { text-align: center; }

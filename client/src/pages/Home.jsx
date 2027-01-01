@@ -18,7 +18,7 @@ export default function Home() {
   loop
   poster="/assets/video/background-thumbnail.jpg"
 >
-  <source src="https://www.youtube.com/watch?v=6yELtczE0C8" type="video/mp4"></source>
+  <source src="/assets/video/background.mp4" type="video/mp4"></source>
 </video>
         <div className="hero-overlay"></div>
         <div className="container hero-content">
