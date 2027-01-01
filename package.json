@@ -1,0 +1,19 @@
+{
+  "name": "nrityasswara-fullstack",
+  "version": "2.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=18.11"
+  },
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "build": "npm --prefix client run build",
+    "start": "node server/index.js",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "client:dev": "npm --prefix client run dev",
+    "client:build": "npm --prefix client run build",
+    "build:php": "npm --prefix client run build && node scripts/build-php.js",
+    "dev:php": "php -S localhost:8000 -t public_html dev/router.php"
+  }
+}

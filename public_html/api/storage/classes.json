@@ -1,0 +1,34 @@
+[
+    {
+        "id": "bharatanatyam-diploma",
+        "dance": "Bharatanatyam",
+        "title": "Bharatanatyam Diploma Course",
+        "level": "Beginner / Advanced",
+        "timing": "",
+        "age": "5+"
+    },
+    {
+        "id": "bharatanatyam-mother-daughter",
+        "dance": "Bharatanatyam",
+        "title": "Bharatanatyam Mother-Daughter",
+        "level": "Beginner / Advanced",
+        "timing": "",
+        "age": ""
+    },
+    {
+        "id": "kathak-all-levels",
+        "dance": "Bharatanatyam",
+        "title": "Bharatanatyam kids",
+        "level": "Beginner / Advanced",
+        "timing": "",
+        "age": "5+"
+    },
+    {
+        "id": "bharatanatyam-ledies",
+        "dance": "Bharatanatyam",
+        "title": "Bharatanatyam Ledies",
+        "level": "Beginner / Advanced",
+        "timing": "",
+        "age": ""
+    }
+]

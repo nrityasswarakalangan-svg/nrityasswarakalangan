@@ -1,0 +1,93 @@
+[
+    {
+        "id": "abhinaya-immersion",
+        "title": "Workshop: Abhinaya Immersion",
+        "label": "Jan 12, 2026",
+        "until": "2026-01-12",
+        "description": "Expressive storytelling through gesture and subtlety. Open to all levels."
+    },
+    {
+        "id": "arangetram-series",
+        "title": "Annual Day",
+        "label": "Dec 20, 2025",
+        "until": "2025-12-20",
+        "description": "Nrityasswara Annual Day"
+    },
+    {
+        "id": "annual-day-2025",
+        "title": "Annual Day 2025",
+        "label": "Dec 20, 2025",
+        "until": "2025-12-20",
+        "description": "Student showcase featuring classical margam pieces and group productions."
+    },
+    {
+        "id": "nritya-festival-2024",
+        "title": "Nritya Festival 2024",
+        "label": "Aug 10, 2024",
+        "until": "2024-08-10",
+        "description": "An annual celebration of dance featuring performances by students and guest artists."
+    },
+    {
+        "id": "nrityaarpana",
+        "title": "Nrityaarpana – 2025",
+        "label": "Jan 24, 2025",
+        "until": "2025-01-24",
+        "description": "MES Auditorium, Pune"
+    },
+    {
+        "id": "kalaarpana-an-offering-of-arts-2025",
+        "title": "Kalaarpana – An Offering of Arts – 2025",
+        "label": "Dec 20, 2025",
+        "until": "2025-12-20",
+        "description": "Zapurza Museum of Art & Culture, Pune"
+    },
+    {
+        "id": "salangai-pooja-ghungroo-poojan",
+        "title": "Salangai Pooja & Ghungroo Poojan",
+        "label": "Every year",
+        "until": "2026-10-10",
+        "description": "Traditional dance ceremonies"
+    },
+    {
+        "id": "durga-havan-ghungroo-poojan",
+        "title": "Durga Havan & Ghungroo Poojan",
+        "label": "Every Year",
+        "until": "2026-10-10",
+        "description": "Durga Havan & Ghungroo Poojan"
+    },
+    {
+        "id": "kalasparsh-dance-festival-2025",
+        "title": "Kalasparsh Dance Festival – 2025",
+        "label": "Nov 23, 2025",
+        "until": "2025-11-23",
+        "description": "Navi Mumbai"
+    },
+    {
+        "id": "shivanjali-dance-festival",
+        "title": "Shivanjali Dance Festival",
+        "label": "Sep 9, 2026",
+        "until": "2026-09-09",
+        "description": "Shivanjali Dance Festival"
+    },
+    {
+        "id": "international-dance-contest-festival",
+        "title": "International Dance Contest & Festival",
+        "label": "Aug 29, 2025",
+        "until": "2025-08-29",
+        "description": "Akhil Natarajan Sanskritik Sangh"
+    },
+    {
+        "id": "nritya-bhav-dance-competition",
+        "title": "Nritya Bhav Dance Competition",
+        "label": "Nov 7, 2025",
+        "until": "2025-11-07",
+        "description": "- National & International Classical Dance Competitions\n- Various Solo, Duet & Group Stage Performances"
+    },
+    {
+        "id": "new-production",
+        "title": "New Production",
+        "label": "Jul 11, 2027",
+        "until": "2027-07-11",
+        "description": "Something big and special... any once Interested please contact me..."
+    }
+]

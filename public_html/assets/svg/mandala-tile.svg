@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280">
+  <g fill="none" stroke="#d4af37" stroke-opacity=".22" stroke-width="1">
+    <circle cx="140" cy="140" r="120"/><circle cx="140" cy="140" r="60"/><circle cx="140" cy="140" r="24"/>
+    <ellipse cx="140" cy="72" rx="13" ry="38" transform="rotate(0 140 140)"/><ellipse cx="140" cy="72" rx="13" ry="38" transform="rotate(45 140 140)"/><ellipse cx="140" cy="72" rx="13" ry="38" transform="rotate(90 140 140)"/><ellipse cx="140" cy="72" rx="13" ry="38" transform="rotate(135 140 140)"/><ellipse cx="140" cy="72" rx="13" ry="38" transform="rotate(180 140 140)"/><ellipse cx="140" cy="72" rx="13" ry="38" transform="rotate(225 140 140)"/><ellipse cx="140" cy="72" rx="13" ry="38" transform="rotate(270 140 140)"/><ellipse cx="140" cy="72" rx="13" ry="38" transform="rotate(315 140 140)"/>
+  </g>
+</svg>
